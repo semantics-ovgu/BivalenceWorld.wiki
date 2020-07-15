@@ -3,7 +3,7 @@ Code Conventions
 __Renaming of serialized variables:__
 - Use [FormerlySerializedAs(“AlterVariablenName”)] attribute
 
-__Nameconventiosn for classes__
+__Name conventions for classes__
 - abstract classes:
   - Prefix: A 
   - Example: ANameOfClass
@@ -22,9 +22,9 @@ __Methoden__
 
 - Order of the methods in classes: 
   1. Unity function
-  2. public method
-  3. protected method
-  4. private method
+  2. Public method
+  3. Protected method
+  4. Private method
 
 - Method length: 
   - Max 42 lines. Signature is not included
