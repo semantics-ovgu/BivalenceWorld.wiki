@@ -1,6 +1,6 @@
 Code Conventions
 
-__Umbenennung von serialisierten Variablen:__
+__Renaming of serialized variables:__
 - [FormerlySerializedAs(“AlterVariablenName”)] 
 - aus dem Namespace UnityEngine.Serialization über die Variable schreiben und dann umbenennen 
 
