@@ -1,14 +1,5 @@
 Code Conventions
 
-__Referenzen im Inspector__
-
-- Bei Referenzen in Unity sollten die Attributes “Optional” und “Required” verwenden -> es soll keine Referenzen ohne diese beiden Attribute geben
-- Value-Types sind immer required -> wenn es dort Spezialfälle gibt, dann mit Odin/Unity 
-arbeiten 
-  - Showif(nameof(_aBoolValue)), HideIf(...)
-    - Darauf aufpassen, dass man diese Variablen dann nicht im Quellcode verwendet
-  - Min(...), Max(...), Range(...)
-
 __Umbenennung von serialisierten Variablen:__
 - [FormerlySerializedAs(“AlterVariablenName”)] 
 - aus dem Namespace UnityEngine.Serialization über die Variable schreiben und dann umbenennen 
@@ -28,17 +19,6 @@ __Nameskonventionen für Klassen__
   - Zusammengehörige Klassen eines Systems dürfen eigene Prefixe haben, die mit “_” abgetrennt werden.
   - Beispiel: KI-System: AI_ANode, AI_ATree, AI_Info, AI_IFoo, …
 
-__Namespaces__
-- Keine Kürzel als Namespaces-Namen!
-- Village2D. XXX
-  - Hier kommen spezifische Sachen für das Spiel hin
-- CustomFramework. XXX
-  - Spielunabhängige Scripte
-- CustomFramework.Editor. XXX
-  - Spielunabhängige Scripte, die nur im Editor verwendet werden können
-- Kein Namespace:
-  - Für Klassen, die häufig verwendet werden z.B. Actoren
-
 __Methoden__
 
 - Methodennamen: 
@@ -54,7 +34,7 @@ __Methoden__
   4. private-Methoden 
 
 - Methoden-Länge: 
-  - Maximal 42 Zeilen -> wenn mehr hat, dann MUSS ausgegliedert werden
+  - Maximal 42 Zeilen
     - Signatur zählt nicht dazu
   - Eine Methode sollte das tun, was ihr Name sagt -> sonst überlegen Teile davon in weitere Methoden auszulagern
 
@@ -73,10 +53,7 @@ Wenn diese Methoden vorwiegend im gleichen Namespace aufgerufen werden, ist die 
 Vor allem wenn die Methoden von Klassen außerhalb des Namespaces/System aufgerufen werden, sollten sie dokumentiert sein
 Spätestens wenn jemand anderes damit arbeiten, muss die Dokumentation da sein
 Beschreibung pflicht
-Parameter nur wenn es spezielle Anforderungen hat (z.B. wird als Kopie verwendet oder wird verändert, …)
-Tags/Label
-//TODO:
-//INFO:
+
 
 __Variablen in Klassen:__
 
