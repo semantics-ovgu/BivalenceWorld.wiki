@@ -1,21 +1,16 @@
 Code Conventions
 
 __Renaming of serialized variables:__
-- [FormerlySerializedAs(“AlterVariablenName”)] 
-- aus dem Namespace UnityEngine.Serialization über die Variable schreiben und dann umbenennen 
+- Use [FormerlySerializedAs(“AlterVariablenName”)] attribute
 
-__Nameskonventionen für Klassen__
-- Abstrakte Klassen:
+__Nameconventiosn for classes__
+- abstract classes:
   - Prefix: A 
-  - Beispiel: ANameOfClass
+  - Example: ANameOfClass
 - Interfaces:
   - Prefix: I 
-  - Beispiel: INameOfInterface
-- Enums:  
-  - Prefix: E 
-  - Beispiel: ENameOfEnum
-- Eigene Prefixe: 
-  - Namenspräfixe von Systemen sollten in dem zugehörigen Namespace liegen
+  - Example: INameOfInterface
+- Own prefixe: 
   - Zusammengehörige Klassen eines Systems dürfen eigene Prefixe haben, die mit “_” abgetrennt werden.
   - Beispiel: KI-System: AI_ANode, AI_ATree, AI_Info, AI_IFoo, …
 
