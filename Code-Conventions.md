@@ -11,68 +11,52 @@ __Nameconventiosn for classes__
   - Prefix: I 
   - Example: INameOfInterface
 - Own prefixe: 
-  - Zusammengehörige Klassen eines Systems dürfen eigene Prefixe haben, die mit “_” abgetrennt werden.
-  - Beispiel: KI-System: AI_ANode, AI_ATree, AI_Info, AI_IFoo, …
+  - Related classes of a system may have their own prefixes, separated by "_".
+  - Example: KI-System: AI_ANode, AI_ATree, AI_Info, AI_IFoo, …
 
 __Methoden__
 
-- Methodennamen: 
-  - In Camel-Case
-  - Sollen als Verb-Ausdruck geschrieben werden
-  - Prefix: Intern_ MethodenName: 
-    - public System-Methoden, die NICHT einfach von jedem verwendet werden sollten
+- Method names: 
+  - Camel-Case
+  - Shall be written as verb expression
 
-- Reihenfolge der Methoden in Klassen: 
-  1. Unity-Funktionen
-  2. public-Methoden
-  3. protected-Methoden
-  4. private-Methoden 
+- Order of the methods in classes: 
+  1. Unity function
+  2. public method
+  3. protected method
+  4. private method
 
-- Methoden-Länge: 
-  - Maximal 42 Zeilen
-    - Signatur zählt nicht dazu
-  - Eine Methode sollte das tun, was ihr Name sagt -> sonst überlegen Teile davon in weitere Methoden auszulagern
+- Method length: 
+  - Max 42 lines. Signature is not included
 
 
-__Klammern-Formatierungen:__
+__Formatting of brackets:__
 
-- Keine Zeilenumbrüche bei Zusammenhängenden if-else if-else Blöcken -> Block gehört zusammen
-- IMMER Klammern setzen, auch bei einzeiligem Quelltext
-- Klammern beginnen in der nächsten Zeile
+- No line breaks for related if-else if-else blocks -> block belongs together
+- ALWAYS put brackets, even with single-line source code
+- Brackets start in the next line
 
-__Kommentare:__
+__Comments:__
 
-Dokumentation:
-Methoden für Schnittstellen sollten dokumentiert sein
-Wenn diese Methoden vorwiegend im gleichen Namespace aufgerufen werden, ist die Dokumentation nicht notwendig
-Vor allem wenn die Methoden von Klassen außerhalb des Namespaces/System aufgerufen werden, sollten sie dokumentiert sein
-Spätestens wenn jemand anderes damit arbeiten, muss die Dokumentation da sein
-Beschreibung pflicht
+Documentation:
+Methods for interfaces should be documented
+Documentation for public methods is mandatory
 
 
-__Variablen in Klassen:__
+__Variables in classes:__
 
-- Variablen stehen ganz oben in der Klasse
-- public Variablen werden Groß geschrieben (als ob sie Getter/Setter wären)
-- Private und protected Variablen beginnen mit einem Unterstrich. z.B. _actor
-- Serialisierungs-Attribute Reihenfolge (innerhalb der Gruppen: [Content] als letztes)
-  - [Required] Variablen kommen nach ganz oben
-  - [Optional] Variablen 
+- Variables are at the top of the class
+- Private and protected variables start with an underscore. e.g. _actor
 
-__Variablen-Initialisierungen:__
+__Variable initializations:__
 
-- Damit keine ungewollten Casts passieren, vor allem bei Verwendung von “var”; und einfacher zu sehen, welcher Typ eine Variable hat:
-- float-Initialisierung mit .f am Ende
-- double-Initialisierungen mit .d am Ende
+- float initialization with .f at the end
+- double initializations with .d at the end
 
-__? und ?? und ?. Operatoren__
+__? and ?? and ?. operators__
 
-- ?. darf nur einmal in einer Zeile verwendet werden
+- ?. may only be used once in a line
 
-__Properties:__
 
-- Als Alternative zu Gettern
-- Wenn sie Getter von Variablen sind, dann da dazu schreiben, sonst wird die Property zu Methoden geschrieben
-- Getter vs. Properties: Nach eigenem Ermessen
 
 
